@@ -2,12 +2,17 @@
 # **Sample Datagram:**
 - player connections
 - joystick connected
-- joystick values (not included here yet)
+- joystick values (includes 4 16-bit signed integers for triggers and one unsigned 16-bit integer for all buttons)
 - robot name
 - local game time
 
 ### Sample  
-  Datagram: "_gmd:180_#**P1:Rook:1:1**;**P2:NoName:0:1**;**P3:Bishop:1:1**;**P4:Knight:1:0**;..."  
-  Format: "Signature:GameTime#PlayerNumber:RobotName:RobotConnection:JoystickConnection;..."
+ Datagram: "gmd:180#         
+   >                     P1:Rook:1:1:2000:2000:2000:2000:20000;      
+   >                     P2:Bishop:1:0:100:100:100:100:1000;  
+   >                     P3:Knight:1:1:1089:1089:1089:1089:10890;  
+   >                     P4:Pawn:1:0:800:800:800:800:8000; 
+   >                     P5:Queen:1:1:3000:3000:3000:3000:30000; 
+   >                     P6:NoName:0:0:900:900:900:900:9000;"
 
-
+ Format: "Signature:GameTime#PlayerNumber:RobotName:RobotConnection:JoystickConnection:LeftTriggerXVal:LeftTriggerYVal:RightTriggerXVal:RightTriggerYVal:ButtonsVal;..."
