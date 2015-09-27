@@ -7,7 +7,7 @@
 - local game time
 
 ### Sample  
- Datagram (note: datagram contains no line breaks): 
+ Datagram (note: datagram contains no line breaks) -
    >                     "gmd:180#         
    >                     P1:Rook:1:1:2000:2000:2000:2000:2000:2000:20000;      
    >                     P2:Bishop:1:0:100:100:100:100:100:100:1000;  
